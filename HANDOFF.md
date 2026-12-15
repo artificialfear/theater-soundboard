@@ -19,3 +19,7 @@ on iPads once opened online. Static site on GitHub Pages, no npm.
 - The Edit passcode is stored only as a hash in cues.js.
 - After changing cues or sounds: push, open the board online on each device, reload once ("Saved for offline").
 - Sound files came from Mat; don't commit copyrighted music without his say-so.
+
+## Tests
+`python3 tests/smoke.py` (Playwright): runs the real show file start to finish, loops, Stop all, keyboard, passcode, offline play, iPad sizes.
+Run it after changing cues.js or adding sounds.
